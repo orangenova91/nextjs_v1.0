@@ -1,0 +1,23 @@
+{
+
+  "topics": [
+    { "id": 1, "title": "html", "body": "html is ..." },
+    { "id": 2, "title": "css", "body": "css is ..." },
+    { "id": 3, "title": "javascript", "body": "javascript is ..." }
+  ],
+  
+  "posts": [
+    {
+      "id": 1,
+      "title": "첫 번째 게시글",
+      "author": "김민준"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "안녕하세요.",
+      "postId": 1
+    }
+  ]
+}
